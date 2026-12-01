@@ -1,0 +1,11 @@
+# Dados privados: nunca versionar
+01_extratos_originais/
+02_base_tratada/
+03_powerbi/*.pbix
+*.pdf
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
